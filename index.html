@@ -1,0 +1,448 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy birthday! ♡</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Playfair+Display:ital,wght@0,500;1,500&family=Poppins:wght@300;400;600&display=swap');
+
+* {
+ margin:0;
+ padding:0;
+ box-sizing:border-box;
+}
+
+body {
+ background:#100b12;
+ color:white;
+ font-family:Poppins,sans-serif;
+}
+
+.page {
+ display:none;
+ min-height:100vh;
+ padding:35px 20px;
+ text-align:center;
+ align-items:center;
+ flex-direction:column;
+ justify-content:center;
+ animation:fade 1s ease;
+}
+
+.page.active { display:flex; }
+
+@keyframes fade {
+ from {opacity:0;transform:translateY(20px);}
+ to {opacity:1;transform:translateY(0);}
+}
+
+h1 {
+ font-family:Cinzel,serif;
+ font-size:clamp(30px,7vw,55px);
+ margin:18px 0;
+}
+
+h2 {
+ font-family:'Playfair Display',serif;
+ margin:15px 0;
+}
+
+p {
+ line-height:1.9;
+ max-width:650px;
+}
+
+button {
+ border:0;
+ border-radius:30px;
+ padding:13px 28px;
+ margin:10px;
+ cursor:pointer;
+ font-family:Poppins;
+ font-weight:600;
+ transition:.3s;
+}
+
+button:hover { transform:scale(1.06); }
+
+.next {
+ background:#f5d5e7;
+ color:#251526;
+}
+
+.back {
+ background:transparent;
+ color:white;
+ border:1px solid #ffffff80;
+}
+
+.cover {
+ width:min(100%,650px);
+ height:280px;
+ object-fit:cover;
+ border-radius:18px;
+ margin:20px 0;
+ box-shadow:0 10px 35px #0008;
+}
+
+.music {
+ background:#ffffff18;
+ padding:18px;
+ border-radius:18px;
+ width:min(100%,380px);
+ margin:20px;
+}
+
+.music audio { width:100%;margin-top:12px; }
+
+.gallery {
+ display:grid;
+ grid-template-columns:repeat(2,1fr);
+ gap:12px;
+ width:min(100%,650px);
+ margin:20px 0;
+}
+
+.gallery img {
+ width:100%;
+ height:180px;
+ object-fit:cover;
+ border-radius:13px;
+}
+
+.footer {
+ opacity:.6;
+ font-size:11px;
+ margin-top:30px;
+}
+
+/* INTRO */
+
+#intro {
+ background:radial-gradient(circle,#512644,#100b12 75%);
+}
+
+/* SABRINA */
+
+#chapter1 {
+ background:linear-gradient(145deg,#813c68,#28142c,#100b12);
+}
+
+#chapter1 h1 {color:#ffd0e9;}
+
+/* MIRACULOUS */
+
+#chapter2 {
+ background:linear-gradient(145deg,#152c56,#171b37,#0c101c);
+}
+
+#chapter2 h1 {color:#ffb5d6;}
+
+/* HELLVERSE */
+
+#chapter3 {
+ background:radial-gradient(circle,#791e35,#28101f,#09080d);
+}
+
+#chapter3 h1 {color:#ff738c;}
+
+/* FINAL */
+
+#chapter4 {
+ background:radial-gradient(circle,#713b51,#1c101c);
+}
+
+.letter {
+ display:none;
+ background:#f2e2cb;
+ color:#482d35;
+ padding:30px 23px;
+ border-radius:8px;
+ width:min(100%,600px);
+ text-align:left;
+ margin:20px auto;
+ font-family:'Playfair Display',serif;
+ line-height:2;
+ animation:fade 1s;
+}
+
+.letter h2 {
+ text-align:center;
+ color:#913e59;
+}
+
+@media(max-width:450px) {
+ .cover {height:220px;}
+ .gallery img {height:140px;}
+}
+</style>
+</head>
+
+<body>
+
+<!-- INTRO -->
+
+<section class="page active" id="intro">
+
+<h1> Happy birthday! ♡</h1>
+
+<p> I made this little site becouse i wanted to give u something special.</p>
+
+<h2> Hope you'll enjoy it ♡⁺◟(●˙▾˙●)◞⁺♡.</h2>
+
+<button class="next" onclick="go(1)">
+Let's start! ✦
+</button>
+
+<div class="footer">A LITTLE GIFT MADE WITH LOVE</div>
+
+</section>
+
+
+<!-- CHAPTER 1 -->
+
+<section class="page" id="chapter1">
+
+<p>CHAPTER ONE</p>
+
+<h1>SABRINA CARPENTER</h1>
+
+<img src="sabrina.jpg" class="cover">
+
+<p>
+since i met u on instagram i noticed u
+  love listening to sabrina's music, hope 
+  u enjoy this song!
+</p>
+
+<div class="music">
+♫ Juno ♫
+<audio id="music1" controls loop>
+<source src="sabrina.mp3" type="audio/mpeg">
+</audio>
+</div>
+
+<button class="back" onclick="go(0)">BACK</button>
+<button class="next" onclick="go(2)">NEXT CHAPTER →</button>
+
+</section>
+
+
+<!-- CHAPTER 2 -->
+
+<section class="page" id="chapter2">
+
+<p>CHAPTER TWO</p>
+
+<h1>MIRACULOUS ♡</h1>
+
+<img src="miraculous.jpg" class="cover">
+
+<p>
+Spots on! 🐞
+A world of adventures, secrets,
+friendship and unforgettable memories.
+  i won't forget the happiness sharing what u like to me, 
+  love ya!
+</p>
+
+<h2>OUR LITTLE MEMORIES</h2>
+
+<div class="gallery">
+<img src="chat1.jpg">
+<img src="chat2.jpg">
+<img src="chat3.jpg">
+<img src="chat4.jpg">
+</div>
+
+<div class="music">
+♫ MIRACULOUS ♫
+<audio id="music2" controls loop>
+<source src="miraculous.mp3" type="audio/mpeg">
+</audio>
+</div>
+
+<button class="back" onclick="go(1)">BACK</button>
+<button class="next" onclick="go(3)">NEXT CHAPTER →</button>
+
+</section>
+
+
+<!-- CHAPTER 3 -->
+
+<section class="page" id="chapter3">
+
+<p>CHAPTER THREE</p>
+
+<h1>WELCOME TO HELL ♡</h1>
+
+<img src="hellverse.jpg" class="cover">
+
+<h2>HAZBIN HOTEL × HELLUVA BOSS</h2>
+
+<p>
+Because ordinary worlds are overrated.
+Here comes your dose of chaotic energy.
+  i thought it will be nice adding sometging we both share
+  i hope we will discover more about each other ⌯' ▾ '⌯
+</p>
+
+<div class="gallery">
+<img src="char1.jpg">
+<img src="char2.jpg">
+<img src="char3.jpg">
+<img src="char4.jpg">
+</div>
+
+<div class="music">
+♫ Love in a bottle ♫
+<audio id="music3" controls loop>
+<source src="hell.mp3" type="audio/mpeg">
+</audio>
+</div>
+
+<button class="back" onclick="go(2)">BACK</button>
+<button class="next" onclick="go(4)">THE FINAL GIFT ♡</button>
+
+</section>
+
+
+<!-- CHAPTER 4 -->
+
+<section class="page" id="chapter4">
+
+<p>THE FINAL CHAPTER</p>
+
+<h1>ONE LAST THING...</h1>
+
+<p>
+You've reached the final destination.
+But there's something waiting for you.
+</p>
+
+<button class="next" id="giftButton" onclick="openGift()">
+OPEN YOUR GIFT ♡
+</button>
+<div class="music">
+  ♫ HAPPY BIRTHDAY SONG 🎂
+  <audio id="music4" controls loop>
+    <source src="birthday.mp3" type="audio/mpeg">
+  </audio>
+</div>
+<div class="letter" id="letter">
+
+<h2>HAPPY BIRTHDAY, BADDIE ♡</h2>
+
+<p>
+To my favorite baddie,
+
+Happy birthday!!
+
+I hope this year brings you beautiful
+memories, unexpected happiness,
+endless laughter and countless reasons
+to smile.
+
+Thank you for all the little moments,
+the random conversations, the chaos,
+the jokes and everything that makes
+our friendship special.
+
+I hope you never stop being yourself.
+Keep shining, keep being iconic,
+and keep making this world a little
+more interesting just by existing.
+
+You deserve the loveliest things in life.
+
+Here's to another year of being
+absolutely unforgettable.
+
+With lots of love,
+Your favorite person ♡
+</p>
+
+<h2>Forever the best♡⁺◟(●˙▾˙●)◞⁺♡ ♡</h2>
+
+</div>
+
+<div class="footer">The end♡</div>
+
+</section>
+
+
+<script>
+
+const pages = [
+ "intro",
+ "chapter1",
+ "chapter2",
+ "chapter3",
+ "chapter4"
+];
+
+const tracks = [
+ null,
+ "music1",
+ "music2",
+ "music3",
+ null
+];
+
+let currentAudio = null;
+
+function stopMusic() {
+
+ if(currentAudio) {
+   currentAudio.pause();
+   currentAudio.currentTime = 0;
+   currentAudio = null;
+ }
+
+}
+
+function go(number) {
+
+ // Stop previous music
+ stopMusic();
+
+ // Change chapter
+ document.querySelectorAll(".page").forEach(page => {
+   page.classList.remove("active");
+ });
+
+ document.getElementById(pages[number]).classList.add("active");
+
+ window.scrollTo({top:0,behavior:"smooth"});
+
+ // Start the new chapter soundtrack
+ if(tracks[number]) {
+
+   currentAudio = document.getElementById(tracks[number]);
+
+   currentAudio.currentTime = 0;
+
+   currentAudio.play().catch(() => {
+     console.log("Autoplay blocked. Use the audio play button.");
+   });
+
+ }
+
+}
+
+function openGift() {
+
+ // Stop all music
+ stopMusic();
+
+ // Reveal birthday letter
+ document.getElementById("letter").style.display = "block";
+
+ document.getElementById("giftButton").style.display = "none";
+
+}
+
+</script>
